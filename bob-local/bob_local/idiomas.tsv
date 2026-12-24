@@ -1,0 +1,187 @@
+en	es	pt	fr	de	it
+Bob live	Bob en vivo	Bob ao vivo	Bob en direct	Bob live	Bob dal vivo
+Understanding your request	Entiende tu pedido	Entendendo o seu pedido	Comprend votre demande	Versteht deine Anfrage	Capisce la tua richiesta
+Looking up real measures online	Busca medidas reales en internet	Procurando medidas reais na internet	Cherche les vraies mesures en ligne	Sucht echte Maße im Internet	Cerca le misure reali in rete
+Writing the Bob program	Escribe el programa de Bob	Escrevendo o programa do Bob	Écrit le programme Bob	Schreibt das Bob-Programm	Scrive il programma di Bob
+Bob is building it	Bob lo construye	O Bob está construindo	Bob le construit	Bob baut es	Bob lo costruisce
+Looking at its work and deciding what to fix	Mira su trabajo y decide qué corregir	Olha o próprio trabalho e decide o que corrigir	Regarde son travail et décide quoi corriger	Prüft das Ergebnis und entscheidet, was zu ändern ist	Guarda il suo lavoro e decide cosa correggere
+Bob found an error and sent it back	Bob encontró un error y se lo devuelve	O Bob achou um erro e devolveu	Bob a trouvé une erreur et la renvoie	Bob hat einen Fehler gefunden und gibt ihn zurück	Bob ha trovato un errore e lo rimanda
+Done	Terminado	Pronto	Terminé	Fertig	Finito
+It did not work	No lo logró	Não conseguiu	Échec	Hat nicht geklappt	Non ci è riuscito
+Program	Programa	Programa	Programme	Programm	Programma
+3D model	Modelo 3D	Modelo 3D	Modèle 3D	3D-Modell	Modello 3D
+Drawing	Dibujo	Desenho	Dessin	Zeichnung	Disegno
+Scene	Escena	Cena	Scène	Szene	Scena
+Photo	Foto	Foto	Photo	Foto	Foto
+Video	Vídeo	Vídeo	Vidéo	Video	Video
+sees its own work	ve lo que hace	vê o que faz	voit ce qu'il fait	sieht sein Ergebnis	vede ciò che fa
+works blind	trabaja a ciegas	trabalha às cegas	travaille à l'aveugle	arbeitet blind	lavora alla cieca
+A green military pickup truck with a cargo bed and a roll bar	Una camioneta militar verde con platón y barra antivuelco	Uma picape militar verde com caçamba e santantônio	Un pick-up militaire vert avec benne et arceau	Ein grüner Militär-Pickup mit Ladefläche und Überrollbügel	Un pick-up militare verde con cassone e roll bar
+Model it	Modelar	Modelar	Modéliser	Modellieren	Modella
+Settings	Ajustes	Configurações	Réglages	Einstellungen	Impostazioni
+What it sees wrong	Lo que ve mal	O que vê de errado	Ce qu'il voit de faux	Was ihm auffällt	Cosa vede di sbagliato
+The program, as it is written	El programa, mientras lo escribe	O programa, enquanto é escrito	Le programme, en cours d'écriture	Das Programm, während es entsteht	Il programma, mentre lo scrive
+This computer	Este computador	Este computador	Cet ordinateur	Dieser Computer	Questo computer
+Graphics card	Tarjeta gráfica	Placa de vídeo	Carte graphique	Grafikkarte	Scheda grafica
+none: the processor will be used	ninguna: se usará el procesador	nenhuma: será usado o processador	aucune : le processeur sera utilisé	keine: der Prozessor wird benutzt	nessuna: si userà il processore
+Memory	Memoria	Memória	Mémoire	Arbeitsspeicher	Memoria
+%.0f GB, and %.0f GB more can be reserved now	%.0f GB, y ahora se pueden reservar %.0f GB más	%.0f GB, e agora é possível reservar mais %.0f GB	%.0f Go, et %.0f Go de plus réservables maintenant	%.0f GB, weitere %.0f GB jetzt reservierbar	%.0f GB, e ora se ne possono riservare altri %.0f GB
+Cores	Núcleos	Núcleos	Cœurs	Kerne	Core
+Disks	Discos	Discos	Disques	Laufwerke	Dischi
+%s  %.0f GB free of %.0f, %s	%s  %.0f GB libres de %.0f, %s	%s  %.0f GB livres de %.0f, %s	%s  %.0f Go libres sur %.0f, %s	%s  %.0f GB frei von %.0f, %s	%s  %.0f GB liberi su %.0f, %s
+hard disk	mecánico	mecânico	disque dur	Festplatte	disco rigido
+unknown type	tipo desconocido	tipo desconhecido	type inconnu	unbekannter Typ	tipo sconosciuto
+system disk	del sistema	do sistema	système	Systemlaufwerk	di sistema
+none	ninguno	nenhum	aucun	keins	nessuno
+Automatic (%s)	Automático (%s)	Automático (%s)	Automatique (%s)	Automatisch (%s)	Automatico (%s)
+%s  %.0f GB free	%s  %.0f GB libres	%s  %.0f GB livres	%s  %.0f Go libres	%s  %.0f GB frei	%s  %.0f GB liberi
+No, nothing leaves this computer	No, nada sale de este computador	Não, nada sai deste computador	Non, rien ne sort de cet ordinateur	Nein, nichts verlässt diesen Computer	No, niente esce da questo computer
+Yes, look up real measures on Wikipedia	Sí, busca medidas reales en Wikipedia	Sim, procura medidas reais na Wikipédia	Oui, chercher les vraies mesures sur Wikipédia	Ja, echte Maße in Wikipedia suchen	Sì, cerca le misure reali su Wikipedia
+Internet	Internet	Internet	Internet	Internet	Internet
+Language	Idioma	Idioma	Langue	Sprache	Lingua
+Round %d	Vuelta %d	Rodada %d	Tour %d	Runde %d	Giro %d
+round %d of %d	vuelta %d de %d	rodada %d de %d	tour %d sur %d	Runde %d von %d	giro %d di %d
+%d parts	%d piezas	%d peças	%d pièces	%d Teile	%d pezzi
+Nothing to show yet	Todavía no hay nada que mostrar	Ainda não há nada para mostrar	Rien à montrer pour l'instant	Noch nichts zu sehen	Ancora niente da mostrare
+Waiting for its turn on the graphics card	Esperando su turno en la tarjeta gráfica	Esperando a vez na placa de vídeo	Attend son tour sur la carte graphique	Wartet auf die Grafikkarte	Aspetta il suo turno sulla scheda grafica
+What the model notices in the pictures of its work appears here.	Aquí aparece lo que la IA nota al mirar las fotos de su modelo.	Aqui aparece o que a IA nota ao olhar as fotos do seu modelo.	Ici s'affiche ce que l'IA remarque sur les images de son modèle.	Hier steht, was der KI an den Bildern ihres Modells auffällt.	Qui appare ciò che l'IA nota guardando le immagini del suo modello.
+Planning its main parts	Planea sus partes principales	Planeja as partes principais	Planifie ses parties principales	Plant die Hauptteile	Pianifica le parti principali
+Realistic textures	Texturas realistas	Texturas realistas	Textures réalistes	Realistische Texturen	Texture realistiche
+Install	Instalar	Instalar	Installer	Installieren	Installa
+No graphics card	Sin tarjeta gráfica	Sem placa de vídeo	Pas de carte graphique	Keine Grafikkarte	Nessuna scheda grafica
+Already here	Ya lo tienes	Você já tem	Déjà présent	Schon vorhanden	Già presente
+Pause	Pausar	Pausar	Pause	Pause	Pausa
+Ready	Listo	Pronto	Prêt	Fertig	Pronto
+Paused. It goes on from there when you press Install again.	En pausa. Sigue desde ahí cuando vuelvas a pulsar Instalar.	Em pausa. Continua daí quando você clicar em Instalar de novo.	En pause. La suite reprend là en appuyant de nouveau sur Installer.	Angehalten. Es geht von dort weiter, wenn du wieder auf Installieren drückst.	In pausa. Riprende da lì quando premi di nuovo Installa.
+Could not finish: %s	No se pudo terminar: %s	Não foi possível terminar: %s	Impossible de terminer : %s	Konnte nicht abgeschlossen werden: %s	Impossibile completare: %s
+Fidelity to the 3D	Fidelidad al 3D	Fidelidade ao 3D	Fidélité à la 3D	Treue zum 3D	Fedeltà al 3D
+Free	Libre	Livre	Libre	Frei	Libera
+Exact to the 3D	Igual al 3D	Igual ao 3D	Identique à la 3D	Genau wie das 3D	Uguale al 3D
+Your 3D	Tu 3D	O seu 3D	Votre 3D	Dein 3D	Il tuo 3D
+How the film will look	Así se verá el vídeo	Assim ficará o vídeo	Aperçu du film	So wird der Film aussehen	Così apparirà il video
+Film with this	Filmar así	Filmar assim	Filmer ainsi	So filmen	Filma così
+Another shot	Otra toma	Outra tomada	Un autre plan	Andere Einstellung	Un'altra inquadratura
+The local AI suggests %d.	La IA local sugiere %d.	A IA local sugere %d.	L'IA locale suggère %d.	Die lokale KI schlägt %d vor.	L'IA locale suggerisce %d.
+The 3D only gives the outline of the main subject. The AI invents the whole place.	El 3D solo da la silueta del protagonista. La IA inventa todo el lugar.	O 3D só dá a silhueta do protagonista. A IA inventa o lugar inteiro.	La 3D ne donne que la silhouette du sujet. L'IA invente tout le lieu.	Das 3D gibt nur den Umriss des Hauptmotivs vor. Die KI erfindet den ganzen Ort.	Il 3D dà solo la sagoma del protagonista. L'IA inventa tutto il luogo.
+The 3D sets the composition. The AI invents the rest.	El 3D pone la composición. La IA inventa lo demás.	O 3D define a composição. A IA inventa o resto.	La 3D fixe la composition. L'IA invente le reste.	Das 3D bestimmt den Bildaufbau. Den Rest erfindet die KI.	Il 3D stabilisce la composizione. L'IA inventa il resto.
+The 3D says where everything is. Materials and small details are up to the AI.	El 3D dice dónde está cada cosa. Los materiales y los detalles los pone la IA.	O 3D diz onde está cada coisa. Os materiais e os detalhes ficam com a IA.	La 3D place chaque chose. Les matières et les détails viennent de l'IA.	Das 3D sagt, wo alles steht. Materialien und Details kommen von der KI.	Il 3D dice dove sta ogni cosa. Materiali e dettagli li mette l'IA.
+The 3D sets every shape. The AI only chooses materials and light.	El 3D manda en todas las formas. La IA solo pone los materiales y la luz.	O 3D manda em todas as formas. A IA só escolhe os materiais e a luz.	La 3D impose toutes les formes. L'IA ne choisit que les matières et la lumière.	Das 3D bestimmt jede Form. Die KI wählt nur Materialien und Licht.	Il 3D decide tutte le forme. L'IA sceglie solo materiali e luce.
+The 3D is painted over: closest to your model, but its mistakes show too.	Se pinta encima del 3D: es lo más parecido a tu modelo, pero también se ven sus errores.	Pinta-se por cima do 3D: é o mais parecido com o seu modelo, mas os erros também aparecem.	On peint par-dessus la 3D : au plus près de votre modèle, mais ses défauts se voient aussi.	Das 3D wird übermalt: am nächsten an deinem Modell, aber auch seine Fehler sind sichtbar.	Si dipinge sopra il 3D: è il più vicino al tuo modello, ma si vedono anche i suoi errori.
+What do you want to make?	¿Qué quieres hacer?	O que você quer fazer?	Que voulez-vous créer ?	Was möchtest du machen?	Che cosa vuoi creare?
+Make it	Hacerlo	Fazer	Créer	Loslegen	Crealo
+References	Referencias	Referências	Références	Referenzen	Riferimenti
+Add	Añadir	Adicionar	Ajouter	Hinzufügen	Aggiungi
+Reference %d: what is it?	Referencia %d: ¿qué es?	Referência %d: o que é?	Référence %d : qu'est-ce que c'est ?	Referenz %d: Was ist das?	Riferimento %d: che cos'è?
+Without references, the AI invents everything from your words. Add one picture or several, and say what each one is.	Sin referencias, la IA inventa todo a partir de tus palabras. Añade una imagen o varias y di qué es cada una.	Sem referências, a IA inventa tudo a partir das suas palavras. Adicione uma ou várias imagens e diga o que é cada uma.	Sans références, l'IA invente tout à partir de vos mots. Ajoutez une ou plusieurs images et dites ce que chacune représente.	Ohne Referenzen erfindet die KI alles aus deinen Worten. Füge ein oder mehrere Bilder hinzu und sag, was jedes zeigt.	Senza riferimenti, l'IA inventa tutto dalle tue parole. Aggiungi una o più immagini e di' che cos'è ciascuna.
+Add the 3D model (.glb) to paint.	Añade el modelo 3D (.glb) que quieres pintar.	Adicione o modelo 3D (.glb) que quer pintar.	Ajoutez le modèle 3D (.glb) à peindre.	Füge das 3D-Modell (.glb) hinzu, das bemalt werden soll.	Aggiungi il modello 3D (.glb) da dipingere.
+Only one 3D model at a time.	Solo un modelo 3D a la vez.	Só um modelo 3D por vez.	Un seul modèle 3D à la fois.	Nur ein 3D-Modell auf einmal.	Un solo modello 3D alla volta.
+Say what each reference is.	Di qué es cada referencia.	Diga o que é cada referência.	Dites ce qu'est chaque référence.	Sag, was jede Referenz zeigt.	Di' che cos'è ogni riferimento.
+Write what you want to make.	Escribe qué quieres hacer.	Escreva o que você quer fazer.	Écrivez ce que vous voulez créer.	Schreib, was du machen möchtest.	Scrivi che cosa vuoi creare.
+This file could not be opened: %s	No se pudo abrir este archivo: %s	Não foi possível abrir este arquivo: %s	Impossible d'ouvrir ce fichier : %s	Diese Datei konnte nicht geöffnet werden: %s	Impossibile aprire questo file: %s
+Pictures and 3D models	Imágenes y modelos 3D	Imagens e modelos 3D	Images et modèles 3D	Bilder und 3D-Modelle	Immagini e modelli 3D
+Person in motion	Persona en movimiento	Pessoa em movimento	Personne en mouvement	Person in Bewegung	Persona in movimento
+10-second video	Vídeo de 10 segundos	Vídeo de 10 segundos	Vidéo de 10 secondes	10-Sekunden-Video	Video di 10 secondi
+One-minute film	Película de un minuto	Filme de um minuto	Film d'une minute	Einminütiger Film	Film di un minuto
+Textures for my 3D	Texturas para mi 3D	Texturas para o meu 3D	Textures pour ma 3D	Texturen für mein 3D	Texture per il mio 3D
+One object with its textures, ready for a game or for Blender	Un objeto con sus texturas, listo para un juego o para Blender	Um objeto com texturas, pronto para um jogo ou para o Blender	Un objet avec ses textures, prêt pour un jeu ou pour Blender	Ein Objekt mit Texturen, bereit für ein Spiel oder Blender	Un oggetto con le sue texture, pronto per un gioco o per Blender
+A realistic picture	Una imagen realista	Uma imagem realista	Une image réaliste	Ein realistisches Bild	Un'immagine realistica
+Someone who walks, waves or runs, with bones	Alguien que camina, saluda o corre, con huesos	Alguém que anda, acena ou corre, com ossos	Quelqu'un qui marche, salue ou court, avec un squelette	Jemand, der geht, winkt oder rennt, mit Skelett	Qualcuno che cammina, saluta o corre, con le ossa
+One shot with a vehicle	Una toma con un vehículo	Uma tomada com um veículo	Un plan avec un véhicule	Eine Einstellung mit einem Fahrzeug	Un'inquadratura con un veicolo
+The AI writes a story and films it	La IA escribe una historia y la filma	A IA escreve uma história e a filma	L'IA écrit une histoire et la filme	Die KI schreibt eine Geschichte und filmt sie	L'IA scrive una storia e la filma
+Paints your model without changing its shape	Pinta tu modelo sin cambiarle la forma	Pinta o seu modelo sem mudar a forma	Peint votre modèle sans changer sa forme	Bemalt dein Modell, ohne die Form zu ändern	Dipinge il tuo modello senza cambiarne la forma
+What the AIs make appears here.	Aquí aparece lo que van haciendo las IA.	Aqui aparece o que as IAs vão fazendo.	Ce que les IA créent apparaît ici.	Hier erscheint, was die KIs machen.	Qui appare quello che le IA creano.
+Done so far	Hecho hasta ahora	Feito até agora	Déjà fait	Bisher erledigt	Fatto finora
+Open the result	Abrir el resultado	Abrir o resultado	Ouvrir le résultat	Ergebnis öffnen	Apri il risultato
+Turn it in 3D, live	Girarlo en 3D, en vivo	Girar em 3D, ao vivo	Le tourner en 3D, en direct	Live in 3D drehen	Giralo in 3D, dal vivo
+This is what will work	Esto es lo que va a trabajar	Isto é o que vai trabalhar	Voici ce qui va travailler	Das wird arbeiten	Ecco che cosa lavorerà
+Waiting for the next step	Esperando el siguiente paso	Esperando o próximo passo	En attente de l'étape suivante	Warten auf den nächsten Schritt	In attesa del prossimo passo
+shot %s	toma %s	tomada %s	plan %s	Einstellung %s	inquadratura %s
+step %d of %d	paso %d de %d	passo %d de %d	étape %d sur %d	Schritt %d von %d	passo %d di %d
+graphics card	tarjeta gráfica	placa de vídeo	carte graphique	Grafikkarte	scheda grafica
+thinks and decides	piensa y decide	pensa e decide	réfléchit et décide	denkt und entscheidet	pensa e decide
+draws	dibuja	desenha	dessine	zeichnet	disegna
+sculpts in 3D	esculpe en 3D	esculpe em 3D	sculpte en 3D	formt in 3D	scolpisce in 3D
+puts the bones in	pone los huesos	coloca os ossos	pose le squelette	setzt das Skelett ein	mette le ossa
+builds the pieces	arma las piezas	monta as peças	assemble les pièces	baut die Teile	monta i pezzi
+films in 3D	filma en 3D	filma em 3D	filme en 3D	filmt in 3D	riprende in 3D
+turns it into a photo	lo vuelve foto	transforma em foto	en fait une photo	macht ein Foto daraus	lo trasforma in foto
+makes the video	hace el vídeo	faz o vídeo	crée la vidéo	macht das Video	crea il video
+doubles the size	duplica el tamaño	dobra o tamanho	double la taille	verdoppelt die Größe	raddoppia la dimensione
+Stop	Detener	Parar	Arrêter	Anhalten	Ferma
+Stopping…	Deteniendo…	Parando…	Arrêt en cours…	Wird angehalten…	Arresto in corso…
+Stopped. What was finished is kept.	Detenido. Lo que ya estaba hecho se conserva.	Parado. O que já estava pronto foi guardado.	Arrêté. Ce qui était terminé est conservé.	Angehalten. Fertiges bleibt erhalten.	Fermato. Ciò che era finito resta salvato.
+Work	Trabajo	Trabalho	Travail	Arbeit	Lavoro
+Connected AI	IA conectada	IA conectada	IA connectée	Verbundene KI	IA collegata
+directs	dirige	dirige	dirige	führt	dirige
+AI	IA	IA	IA	KI	IA
+When a video is made, its shots appear here, and you choose how much the 3D rules them.	Cuando se haga un vídeo, sus tomas aparecen aquí y tú escoges cuánto manda el 3D.	Quando um vídeo for feito, as tomadas aparecem aqui e você escolhe quanto o 3D manda.	Quand une vidéo est faite, ses plans apparaissent ici et vous choisissez combien la 3D les guide.	Sobald ein Video entsteht, erscheinen hier seine Einstellungen, und du wählst, wie stark das 3D sie bestimmt.	Quando si crea un video, le sue riprese appaiono qui e scegli quanto il 3D le guida.
+Connect your AI: copy the line, and paste it in a terminal.	Conecta tu IA: copia la línea y pégala en una terminal.	Conecte a sua IA: copie a linha e cole em um terminal.	Connectez votre IA : copiez la ligne et collez-la dans un terminal.	Verbinde deine KI: Kopiere die Zeile und füge sie in ein Terminal ein.	Collega la tua IA: copia la riga e incollala in un terminale.
+Copied	Copiado	Copiado	Copié	Kopiert	Copiato
+Another one (JSON)	Otra (JSON)	Outra (JSON)	Une autre (JSON)	Eine andere (JSON)	Un'altra (JSON)
+Nobody is connected yet. When Claude, Codex or another AI uses Framelore, you will read here what it decides, which AIs it chooses and what it gets.	Todavía no hay nadie conectado. Cuando Claude, Codex u otra IA use Framelore, aquí vas a leer qué decide, qué IA escoge y qué obtiene.	Ainda não há ninguém conectado. Quando Claude, Codex ou outra IA usar o Framelore, aqui você lerá o que ela decide, quais IAs escolhe e o que obtém.	Personne n'est encore connecté. Quand Claude, Codex ou une autre IA utilisera Framelore, vous lirez ici ce qu'elle décide, quelles IA elle choisit et ce qu'elle obtient.	Noch ist niemand verbunden. Wenn Claude, Codex oder eine andere KI Framelore nutzt, liest du hier, was sie entscheidet, welche KIs sie wählt und was sie bekommt.	Nessuno è ancora collegato. Quando Claude, Codex o un'altra IA userà Framelore, qui leggerai cosa decide, quali IA sceglie e cosa ottiene.
+%s has connected	%s se conectó	%s se conectou	%s s'est connecté	%s hat sich verbunden	%s si è collegato
+it reads the request itself	lee el pedido ella misma	ela mesma lê o pedido	elle lit la demande elle-même	sie liest die Anfrage selbst	legge lei stessa la richiesta
+Bonsai 27B reads the request	Bonsai 27B lee el pedido	Bonsai 27B lê o pedido	Bonsai 27B lit la demande	Bonsai 27B liest die Anfrage	Bonsai 27B legge la richiesta
+fidelity %s	fidelidad %s	fidelidade %s	fidélité %s	Treue %s	fedeltà %s
+Finished: %s	Terminado: %s	Terminado: %s	Terminé : %s	Fertig: %s	Finito: %s
+reads a guide	lee una guía	lê um guia	lit un guide	liest eine Anleitung	legge una guida
+looks at this computer	mira este computador	olha este computador	regarde cet ordinateur	sieht sich diesen Computer an	guarda questo computer
+starts a work	empieza un trabajo	começa um trabalho	commence un travail	beginnt eine Arbeit	inizia un lavoro
+looks at how it goes	mira cómo va	olha como vai	regarde où ça en est	sieht nach, wie es läuft	guarda come procede
+stops it	lo detiene	para o trabalho	l'arrête	hält es an	lo ferma
+looks at the last works	mira los últimos trabajos	olha os últimos trabalhos	regarde les derniers travaux	sieht sich die letzten Arbeiten an	guarda gli ultimi lavori
+reads how Bob works	lee cómo funciona Bob	lê como o Bob funciona	lit comment fonctionne Bob	liest, wie Bob funktioniert	legge come funziona Bob
+builds with Bob	construye con Bob	constrói com o Bob	construit avec Bob	baut mit Bob	costruisce con Bob
+looks at the model	mira el modelo	olha o modelo	regarde le modèle	sieht sich das Modell an	guarda il modello
+puts on the textures	le pone las texturas	coloca as texturas	pose les textures	bringt die Texturen auf	applica le texture
+looks at the materials	mira los materiales	olha os materiais	regarde les matériaux	sieht sich die Materialien an	guarda i materiali
+reads the model	lee el modelo	lê o modelo	lit le modèle	liest das Modell	legge il modello
+moves a part	mueve una pieza	move uma peça	déplace une pièce	bewegt ein Teil	sposta un pezzo
+changes a number	cambia un número	muda um número	change un nombre	ändert eine Zahl	cambia un numero
+It uses: %s	Usa: %s	Usa: %s	Utilise : %s	Nutzt: %s	Usa: %s
+reads what there is to decide	lee qué hay que decidir	lê o que é preciso decidir	lit ce qu'il faut décider	liest, was zu entscheiden ist	legge cosa c'è da decidere
+off	apagada	desligada	éteinte	aus	spenta
+This work cannot be made without %s.	Este trabajo no se puede hacer sin %s.	Este trabalho não pode ser feito sem %s.	Ce travail ne peut pas se faire sans %s.	Diese Arbeit geht nicht ohne %s.	Questo lavoro non si può fare senza %s.
+Click on an AI to leave it out.	Haz clic en una IA para no usarla.	Clique em uma IA para não usá-la.	Cliquez sur une IA pour ne pas l'utiliser.	Klicke auf eine KI, um sie wegzulassen.	Fai clic su una IA per non usarla.
+Pieces	Piezas	Peças	Pièces	Bausteine	Pezzi
+Nothing is obligatory. Install only what you want; what you already have is not downloaded again.	Nada es obligatorio. Instala solo lo que quieras; lo que ya tienes no se vuelve a descargar.	Nada é obrigatório. Instale só o que quiser; o que você já tem não é baixado de novo.	Rien n'est obligatoire. Installez seulement ce que vous voulez ; ce que vous avez déjà n'est pas téléchargé à nouveau.	Nichts ist Pflicht. Installiere nur, was du willst; was du schon hast, wird nicht noch einmal geladen.	Niente è obbligatorio. Installa solo quello che vuoi; quello che hai già non viene scaricato di nuovo.
+From a drawing to a 3D model	De un dibujo a un modelo 3D	De um desenho a um modelo 3D	D'un dessin à un modèle 3D	Von einer Zeichnung zum 3D-Modell	Da un disegno a un modello 3D
+Video that follows the 3D	Vídeo que sigue el 3D	Vídeo que segue o 3D	Vidéo qui suit la 3D	Video, das dem 3D folgt	Video che segue il 3D
+Video 3 times faster	Vídeo 3 veces más rápido	Vídeo 3 vezes mais rápido	Vidéo 3 fois plus rapide	Video 3-mal schneller	Video 3 volte più veloce
+Doubles the size of photos and videos	Duplica el tamaño de fotos y vídeos	Dobra o tamanho de fotos e vídeos	Double la taille des photos et des vidéos	Verdoppelt die Größe von Fotos und Videos	Raddoppia la dimensione di foto e video
+Reads your request and writes the story, when no big AI is connected	Lee tu pedido y escribe la historia, cuando no hay una IA grande conectada	Lê o seu pedido e escreve a história, quando não há uma IA grande conectada	Lit votre demande et écrit l'histoire, quand aucune grande IA n'est connectée	Liest deine Anfrage und schreibt die Geschichte, wenn keine große KI verbunden ist	Legge la tua richiesta e scrive la storia, quando non è collegata una grande IA
+Missing: %s. Install it in Pieces, or click on that AI to leave it out.	Falta: %s. Instálala en Piezas, o haz clic en esa IA para no usarla.	Falta: %s. Instale em Peças, ou clique nessa IA para não usá-la.	Il manque : %s. Installez-la dans Pièces, ou cliquez sur cette IA pour ne pas l'utiliser.	Es fehlt: %s. Installiere es unter Bausteine, oder klicke auf diese KI, um sie wegzulassen.	Manca: %s. Installala in Pezzi, o fai clic su quella IA per non usarla.
+Prompts	Prompts	Prompts	Prompts	Prompts	Prompt
+Paint my 3D model	Pinta mi modelo 3D	Pinte o meu modelo 3D	Peins mon modèle 3D	Bemale mein 3D-Modell	Dipingi il mio modello 3D
+Framelore connected. You have a finished model without textures, or with ugly ones.	Con Framelore conectado. Tienes un modelo terminado sin texturas, o con unas feas.	Com o Framelore conectado. Você tem um modelo pronto sem texturas, ou com texturas feias.	Avec Framelore connecté. Vous avez un modèle terminé sans textures, ou avec de mauvaises.	Mit verbundenem Framelore. Du hast ein fertiges Modell ohne Texturen oder mit hässlichen.	Con Framelore collegato. Hai un modello finito senza texture, o con texture brutte.
+You model, my computer paints	Tú modelas, mi computador pinta	Você modela, meu computador pinta	Tu modélises, mon ordinateur peint	Du modellierst, mein Computer malt	Tu modelli, il mio computer dipinge
+For an AI that already models in Blender or by script (Claude, Codex...) and only lacks realistic textures.	Para una IA que ya modela en Blender o por programa (Claude, Codex...) y solo le faltan texturas realistas.	Para uma IA que já modela no Blender ou por script (Claude, Codex...) e só precisa de texturas realistas.	Pour une IA qui modélise déjà dans Blender ou par script (Claude, Codex...) et à qui il ne manque que des textures réalistes.	Für eine KI, die schon in Blender oder per Skript modelliert (Claude, Codex...) und der nur realistische Texturen fehlen.	Per una IA che modella già in Blender o con script (Claude, Codex...) e a cui mancano solo texture realistiche.
+Turn a picture of my 3D into a photo	Vuelve foto una imagen de mi 3D	Transforme uma imagem do meu 3D em foto	Transforme une image de ma 3D en photo	Mach aus einem Bild meines 3D ein Foto	Trasforma un'immagine del mio 3D in una foto
+You have a scene in Blender, in a game engine or in Bob, and you want to see it real.	Tienes una escena en Blender, en un motor de juegos o en Bob, y quieres verla real.	Você tem uma cena no Blender, em um motor de jogos ou no Bob, e quer vê-la real.	Vous avez une scène dans Blender, dans un moteur de jeu ou dans Bob, et vous voulez la voir réelle.	Du hast eine Szene in Blender, in einer Spiel-Engine oder in Bob und willst sie echt sehen.	Hai una scena in Blender, in un motore di gioco o in Bob, e vuoi vederla reale.
+Direct a one-minute film	Dirige una película de un minuto	Dirija um filme de um minuto	Réalise un film d'une minute	Führe Regie bei einem Ein-Minuten-Film	Dirigi un film di un minuto
+Framelore connected, with the pieces for video installed.	Con Framelore conectado y las piezas de vídeo instaladas.	Com o Framelore conectado e as peças de vídeo instaladas.	Avec Framelore connecté et les pièces vidéo installées.	Mit verbundenem Framelore und installierten Video-Bausteinen.	Con Framelore collegato e i pezzi per il video installati.
+Write my request for me	Escribe mi pedido por mí	Escreva o meu pedido por mim	Écris ma demande à ma place	Schreib meine Anfrage für mich	Scrivi la richiesta per me
+Nothing to connect: copy this into any chat, and paste its answer in the window.	Sin conectar nada: copia esto en cualquier chat y pega su respuesta en la ventana.	Sem conectar nada: copie isto em qualquer chat e cole a resposta na janela.	Rien à connecter : copiez ceci dans n'importe quel chat et collez sa réponse dans la fenêtre.	Nichts zu verbinden: kopiere das in einen beliebigen Chat und füge die Antwort im Fenster ein.	Niente da collegare: copialo in qualsiasi chat e incolla la risposta nella finestra.
+Find the defects	Encuentra los defectos	Encontre os defeitos	Trouve les défauts	Finde die Fehler	Trova i difetti
+Give any AI that sees pictures the result, and get a better request.	Dale el resultado a cualquier IA que vea imágenes y recibe un pedido mejor.	Dê o resultado a qualquer IA que veja imagens e receba um pedido melhor.	Donnez le résultat à n'importe quelle IA qui voit les images et obtenez une meilleure demande.	Gib das Ergebnis einer KI, die Bilder sieht, und erhalte eine bessere Anfrage.	Dai il risultato a qualsiasi IA che veda le immagini e ottieni una richiesta migliore.
+Save the skill for my AI (.zip)	Guardar la skill para mi IA (.zip)	Salvar a skill para a minha IA (.zip)	Enregistrer la skill pour mon IA (.zip)	Skill für meine KI speichern (.zip)	Salva la skill per la mia IA (.zip)
+The guides of the program: which AI for each case, how to ask and which defects to look for.	Las guías del programa: qué IA conviene en cada caso, cómo pedir y qué defectos buscar.	Os guias do programa: qual IA para cada caso, como pedir e que defeitos procurar.	Les guides du programme : quelle IA pour chaque cas, comment demander et quels défauts chercher.	Die Anleitungen des Programms: welche KI für welchen Fall, wie man fragt und welche Fehler man sucht.	Le guide del programma: quale IA per ogni caso, come chiedere e quali difetti cercare.
+Copy	Copiar	Copiar	Copier	Kopieren	Copia
+Paste it in your AI and write your part at the end.	Pégalo en tu IA y escribe tu parte al final.	Cole na sua IA e escreva a sua parte no final.	Collez-le dans votre IA et écrivez votre partie à la fin.	Füge es in deine KI ein und schreibe deinen Teil ans Ende.	Incollalo nella tua IA e scrivi la tua parte alla fine.
+For this computer: %s	Para este computador: %s	Para este computador: %s	Pour cet ordinateur : %s	Für diesen Computer: %s	Per questo computer: %s
+Everything fits: Blender films, and the big AIs draw, sculpt and make the video. Bob is optional.	Cabe todo: Blender filma, y las IA grandes dibujan, esculpen y hacen el vídeo. Bob es opcional.	Cabe tudo: o Blender filma, e as IAs grandes desenham, esculpem e fazem o vídeo. O Bob é opcional.	Tout tient : Blender filme, et les grandes IA dessinent, sculptent et font la vidéo. Bob est facultatif.	Alles passt: Blender filmt, und die großen KIs zeichnen, formen und machen das Video. Bob ist optional.	Ci sta tutto: Blender filma, e le IA grandi disegnano, scolpiscono e fanno il video. Bob è facoltativo.
+Textures, photos and 3D models. Shapes with measures, with Bob. The video may not fit.	Texturas, fotos y modelos 3D. Las formas con medidas, con Bob. El vídeo puede no caber.	Texturas, fotos e modelos 3D. Formas com medidas, com o Bob. O vídeo pode não caber.	Textures, photos et modèles 3D. Les formes mesurées, avec Bob. La vidéo peut ne pas tenir.	Texturen, Fotos und 3D-Modelle. Formen nach Maß mit Bob. Das Video passt vielleicht nicht.	Texture, foto e modelli 3D. Le forme con misure, con Bob. Il video potrebbe non starci.
+Textures and photos. For shapes, Bob, which does not use the card.	Texturas y fotos. Para las formas, Bob, que no usa la tarjeta.	Texturas e fotos. Para as formas, o Bob, que não usa a placa.	Textures et photos. Pour les formes, Bob, qui n'utilise pas la carte.	Texturen und Fotos. Für Formen Bob, das die Karte nicht benutzt.	Texture e foto. Per le forme, Bob, che non usa la scheda.
+Bob and a small AI, without Blender or a card. Realistic textures need an NVIDIA card with 8 GB.	Bob y una IA pequeña, sin Blender ni tarjeta. Las texturas realistas piden una tarjeta NVIDIA de 8 GB.	Bob e uma IA pequena, sem Blender nem placa. As texturas realistas pedem uma placa NVIDIA de 8 GB.	Bob et une petite IA, sans Blender ni carte. Les textures réalistes demandent une carte NVIDIA de 8 Go.	Bob und eine kleine KI, ohne Blender und ohne Karte. Realistische Texturen brauchen eine NVIDIA-Karte mit 8 GB.	Bob e una piccola IA, senza Blender né scheda. Le texture realistiche richiedono una scheda NVIDIA da 8 GB.
+It is an estimate: nobody has tried it on one like yours.	Es un cálculo: nadie lo ha probado en uno como el tuyo.	É uma estimativa: ninguém testou em um como o seu.	C'est une estimation : personne ne l'a essayé sur un ordinateur comme le vôtre.	Das ist geschätzt: Niemand hat es auf einem wie deinem getestet.	È una stima: nessuno l'ha provato su uno come il tuo.
+Install all this	Instalar todo esto	Instalar tudo isto	Installer tout ceci	All das installieren	Installa tutto questo
+New version %s	Versión nueva %s	Nova versão %s	Nouvelle version %s	Neue Version %s	Nuova versione %s
+Update	Actualizar	Atualizar	Mettre à jour	Aktualisieren	Aggiorna
+Close this window to finish the update.	Cierra esta ventana para terminar la actualización.	Feche esta janela para terminar a atualização.	Fermez cette fenêtre pour terminer la mise à jour.	Schließe dieses Fenster, um die Aktualisierung abzuschließen.	Chiudi questa finestra per completare l'aggiornamento.
+Your AI works inside Blender, with 28 guides of modelling and light	Tu IA trabaja dentro de Blender, con 28 guías de modelado y luz	A sua IA trabalha dentro do Blender, com 28 guias de modelagem e luz	Votre IA travaille dans Blender, avec 28 guides de modélisation et de lumière	Deine KI arbeitet in Blender, mit 28 Anleitungen zu Modellierung und Licht	La tua IA lavora dentro Blender, con 28 guide di modellazione e luce
+MCP for Blender and Blender Agent Skills. It connects every AI app of this computer	MCP for Blender y Blender Agent Skills. Conecta todas las apps de IA de este PC	MCP for Blender e Blender Agent Skills. Conecta todos os apps de IA deste PC	MCP for Blender et Blender Agent Skills. Connecte toutes les applis d’IA de ce PC	MCP for Blender und Blender Agent Skills. Verbindet alle KI-Apps dieses PCs	MCP for Blender e Blender Agent Skills. Collega tutte le app di IA di questo PC
+Exact shapes with Bob, without Blender or a big card	Formas exactas con Bob, sin Blender ni tarjeta grande	Formas exatas com o Bob, sem Blender nem placa grande	Formes exactes avec Bob, sans Blender ni grande carte	Exakte Formen mit Bob, ohne Blender und ohne große Karte	Forme esatte con Bob, senza Blender né una grande scheda
+fast video	vídeo rápido	vídeo rápido	vidéo rapide	schnelles Video	video rapido
+careful video	vídeo cuidadoso	vídeo cuidadoso	vidéo soignée	sorgfältiges Video	video accurato
+Realistic textures for your 3D models	Texturas realistas para tus modelos 3D	Texturas realistas para os seus modelos 3D	Des textures réalistes pour vos modèles 3D	Realistische Texturen für deine 3D-Modelle	Texture realistiche per i tuoi modelli 3D
+Photos and drawings	Fotos y dibujos	Fotos e desenhos	Photos et dessins	Fotos und Zeichnungen	Foto e disegni

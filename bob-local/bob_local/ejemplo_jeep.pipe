@@ -1,0 +1,26 @@
+W = 1.6
+L = 3.4
+r = 0.37
+axle = 1.05
+low = 0.45
+belt = 1.02
+nose = L/2 - 0.08
+dash = 0.35
+chassis = box(W*0.6, L*0.94, 0.16, at=(0,0,low)) | mat("dark_steel", color=(0.12,0.12,0.11), metallic=0.8, roughness=0.5, dirt=0.4)
+tub = box(W*0.94, dash + L/2 - 0.05, belt-low, z0=low, at=(0,(dash-L/2+0.05)/2,0)) | shell(0.04) | mat("olive", color=(0.30,0.33,0.19), roughness=0.55, dirt=0.35, wear=0.4)
+hood = side([(dash-0.05,low),(nose,low),(nose,belt-0.1),(nose-0.12,belt-0.04),(dash-0.05,belt+0.03)], W*0.7) | bevel(all,0.02,segs=2) | mat("olive", color=(0.30,0.33,0.19), roughness=0.55, dirt=0.35, wear=0.4)
+_fender = side([(axle-r-0.2,low+0.1),(axle-r-0.05,r*2+0.08),(axle+r+0.1,r*2+0.08),(axle+r+0.1,r*2+0.03),(axle-r,r*2+0.03),(axle-r-0.12,low+0.1)], 0.3)
+fenders = join(_fender | move(W/2-0.15,0,0), [_fender | move(0.15-W/2,0,0)]) | mat("olive", color=(0.30,0.33,0.19), roughness=0.55, dirt=0.35, wear=0.4)
+slots = box(0.05, 0.03, 0.32, at=[(x*0.11, nose, low+0.34) for x in range(-3,4)]) | mat("black", color=(0.03,0.03,0.03), roughness=0.9)
+headlights = cyl(0.09, 0.08, axis="y", at=[(x*W*0.29, nose+0.02, belt-0.2) for x in (-1,1)]) | mat("lamp", color=(0.85,0.83,0.75), roughness=0.15)
+bumper = box(W, 0.12, 0.18, at=(0, nose+0.05, low+0.05)) | bevel(all,0.02,segs=2) | mat("steel_paint", color=(0.3,0.3,0.29), metallic=0.9, roughness=0.45, dirt=0.4)
+frame = hoop(W*0.86, 0.5, 0.025) | move(0, dash-0.02, belt-0.01) | mat("olive", color=(0.30,0.33,0.19), roughness=0.55, dirt=0.35, wear=0.4)
+windscreen = box(W*0.84, 0.02, 0.46, z0=belt, at=(0,dash-0.02,0)) | mat("dark_glass", color=(0.05,0.07,0.08), roughness=0.06)
+seats = join(box(0.5,0.5,0.14,at=(0.36,-0.35,low+0.35)), [box(0.5,0.5,0.14,at=(-0.36,-0.35,low+0.35)), box(0.5,0.1,0.55,at=(0.36,-0.62,low+0.6)), box(0.5,0.1,0.55,at=(-0.36,-0.62,low+0.6)), box(1.2,0.4,0.3,at=(0,-0.4,low+0.15))]) | bevel(all,0.03,segs=2) | mat("canvas", color=(0.3,0.28,0.2), roughness=0.95)
+roll_bar = hoop(W*0.86, 0.78, 0.03) | move(0, -1.1, belt-0.05) | mat("steel_paint", color=(0.3,0.3,0.29), metallic=0.9, roughness=0.45)
+_tyre = wheel(r, 0.22)
+_rim = rim(r, 0.22)
+dx = W/2 - 0.11
+wheels = join(_tyre | move(dx,axle,r), [_tyre | move(-dx,axle,r), _tyre | move(dx,-axle,r), _tyre | move(-dx,-axle,r)]) | mat("tyre", color=(0.05,0.05,0.05), roughness=0.9, dirt=0.4)
+rims = join(_rim | move(dx,axle,r), [_rim | move(-dx,axle,r), _rim | move(dx,-axle,r), _rim | move(-dx,-axle,r)]) | mat("rim_paint", color=(0.3,0.31,0.27), roughness=0.5, dirt=0.4)
+spare = wheel(r, 0.2) | rot(0,0,90) | move(0.3, -L/2-0.05, belt-0.05) | mat("tyre", color=(0.05,0.05,0.05), roughness=0.9, dirt=0.4)
